@@ -31,7 +31,7 @@ comments: false
 <div class="bizz-role">
 <p class="bizz-role-name bizz-brand"><span class="bizz-logo-lux" role="img" aria-hidden="true"></span>luxtron systems</p>
 <p class="bizz-role-title">partner, systems &amp; ai engineer</p>
-<p class="bizz-role-desc">from components to intelligence. luxtron started out supplying led components, grew into lighting controls across the gcc (dali, helvar, casambi, knx), and is now working on building ai that runs buildings.</p>
+<p class="bizz-role-desc">from components to intelligence. luxtron started out supplying led components, grew into lighting controls across the gcc, and is now working on building ai that runs buildings.</p>
 <p class="bizz-role-links bizz-split"><a href="https://luxtron.net">luxtron.net</a><a href="mailto:nikhil@luxtron.net">nikhil@luxtron.net</a></p>
 </div>
 <div class="bizz-role">
