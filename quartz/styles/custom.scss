@@ -1001,6 +1001,45 @@ body[data-slug="bizz"] {
     }
   }
 
+  .bizz-head-qr {
+    cursor: pointer;
+  }
+
+  // vcard-sized QR is too dense at thumbnail size, so it opens full screen
+  .bizz-qr-dialog {
+    border: none;
+    border-radius: 16px;
+    padding: 1.25rem;
+    background: #fff;
+    color: #222;
+    text-align: center;
+    max-width: 92vw;
+
+    &::backdrop {
+      background: rgba(0, 0, 0, 0.75);
+    }
+
+    img {
+      display: block;
+      width: min(80vw, 420px);
+      height: auto;
+      margin: 0 auto 0.75rem;
+      image-rendering: pixelated;
+    }
+
+    // fixed colours: the dialog is always white, whatever the theme
+    p {
+      font-size: 0.9rem;
+      color: #222 !important;
+    }
+
+    .bizz-qr-close {
+      margin-top: 0.25rem;
+      color: #777 !important;
+      font-size: 0.75rem;
+    }
+  }
+
   .bizz-name {
     font-size: 1.25rem;
     font-weight: 700;

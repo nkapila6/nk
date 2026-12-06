@@ -14,9 +14,9 @@ comments: false
 <p class="bizz-title">systems &amp; ai engineer</p>
 <p class="bizz-loc">dubai, uae</p>
 </div>
-<div class="bizz-head-qr">
+<div class="bizz-head-qr" role="button" tabindex="0" onclick="document.getElementById('bizz-qr-big').showModal()">
 <img src="/static/bizz-contact-qr.svg" alt="QR code that adds Nikhil Kapila to your contacts" />
-<p>scan to save</p>
+<p>tap to enlarge</p>
 </div>
 </div>
 <a class="bizz-save" href="/static/nk.vcf" data-router-ignore data-android="intent:#Intent;action=android.intent.action.INSERT;type=vnd.android.cursor.dir/raw_contact;S.name=Nikhil%20Kapila;S.phone=%2B971503564790;S.email=nkapila6%40proton.me;S.secondary_email=nikhil%40luxtron.net;S.tertiary_email=nikhil%40resourcefulengineer.com;S.company=Luxtron%20Systems;S.job_title=Partner%2C%20Systems%20%26%20AI%20Engineer;S.browser_fallback_url=https%3A%2F%2Fnkapila.me%2Fstatic%2Fnk.vcf;end" onclick="if(/android/i.test(navigator.userAgent))this.href=this.dataset.android">save contact</a>
@@ -58,4 +58,9 @@ comments: false
 <img src="/static/bizz-qr.svg" alt="QR code for nkapila.me/bizz" />
 <p>scan to open this page<br/>nkapila.me/bizz</p>
 </div>
+<dialog id="bizz-qr-big" class="bizz-qr-dialog" onclick="this.close()">
+<img src="/static/bizz-contact-qr.svg" alt="QR code that adds Nikhil Kapila to your contacts" />
+<p>scan with your camera to save my contact</p>
+<p class="bizz-qr-close">tap anywhere to close</p>
+</dialog>
 </div>
