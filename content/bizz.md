@@ -19,7 +19,7 @@ comments: false
 <p>scan to save</p>
 </div>
 </div>
-<a class="bizz-save" href="/static/nk.vcf">save contact</a>
+<a class="bizz-save" href="/static/nk.vcf" data-router-ignore data-android="intent:#Intent;action=android.intent.action.INSERT;type=vnd.android.cursor.dir/raw_contact;S.name=Nikhil%20Kapila;S.phone=%2B971503564790;S.email=nkapila6%40proton.me;S.secondary_email=nikhil%40luxtron.net;S.tertiary_email=nikhil%40resourcefulengineer.com;S.company=Luxtron%20Systems;S.job_title=Partner%2C%20Systems%20%26%20AI%20Engineer;S.browser_fallback_url=https%3A%2F%2Fnkapila.me%2Fstatic%2Fnk.vcf;end" onclick="if(/android/i.test(navigator.userAgent))this.href=this.dataset.android">save contact</a>
 <div class="bizz-actions">
 <a href="tel:+971503564790">call</a>
 <a href="https://wa.me/971503564790">whatsapp</a>
