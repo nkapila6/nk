@@ -843,7 +843,8 @@ article video {
 }
 
 /* links page (linktree) */
-body[data-slug="links"] {
+body[data-slug="links"],
+body[data-slug="bizz"] {
   // bare page: keep the top nav, drop sidebars, feed, graph and footer
   #quartz-body .sidebar.left,
   #quartz-body .sidebar.right,
@@ -935,5 +936,298 @@ body[data-slug="links"] {
       border-color: var(--secondary);
       transform: translateY(-2px);
     }
+  }
+}
+
+/* bizz page (business card), shares the bare layout above */
+.bizz {
+  max-width: 30rem;
+  margin: 1rem auto 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-family: var(--codeFont);
+
+  p {
+    margin: 0;
+  }
+
+  a .external-icon {
+    display: none;
+  }
+
+  .bizz-card {
+    padding: 1.25rem;
+    border: 1px solid var(--lightgray);
+    border-radius: 12px;
+    background: var(--light);
+    box-shadow: 0 6px 24px -12px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .bizz-head {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .bizz-avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    border: 1px dashed var(--gray);
+    padding: 3px;
+    margin: 0;
+    flex-shrink: 0;
+  }
+
+  // contact QR holds the vcard itself, so a phone camera offers "add contact"
+  .bizz-head-qr {
+    margin-left: auto;
+    flex-shrink: 0;
+    text-align: center;
+    color: var(--gray);
+    font-size: 0.7rem;
+
+    img {
+      display: block;
+      width: 104px;
+      height: 104px;
+      margin: 0 0 0.25rem;
+      border-radius: 4px;
+      image-rendering: pixelated;
+    }
+  }
+
+  .bizz-name {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--dark);
+  }
+
+  .bizz-title {
+    color: var(--darkgray);
+    font-size: 0.9rem;
+  }
+
+  .bizz-loc {
+    color: var(--gray);
+    font-size: 0.85rem;
+  }
+
+  .bizz-save,
+  .bizz-actions a {
+    display: block;
+    box-sizing: border-box;
+    padding: 0.7rem 0.5rem;
+    text-align: center;
+    border-radius: 999px;
+    border: 1px solid var(--lightgray);
+    color: var(--dark);
+    background: var(--light);
+    transition:
+      transform 0.15s ease,
+      border-color 0.15s ease,
+      color 0.15s ease;
+
+    &:hover {
+      color: var(--secondary);
+      border-color: var(--secondary);
+      transform: translateY(-2px);
+    }
+  }
+
+  .bizz-save {
+    font-weight: 700;
+    border: 1.5px solid var(--secondary);
+    color: var(--secondary);
+  }
+
+  .bizz-actions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+    font-size: 0.85rem;
+  }
+
+  .bizz-group {
+    margin-top: 1.25rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--gray);
+
+    &::before {
+      content: "# ";
+      color: var(--secondary);
+    }
+  }
+
+  .bizz-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+
+  .bizz-role {
+    padding: 0.85rem 1rem;
+    border: 1px dashed var(--lightgray);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .bizz-role-name {
+    font-weight: 700;
+    color: var(--dark);
+  }
+
+  // labels stay grey so only links carry the accent colour
+  // name on the left, logo pushed to the right
+  .bizz-brand {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+
+  // site on the left, email on the right; email stays right when it wraps
+  .bizz-split a:last-child {
+    margin-left: auto;
+  }
+
+  // luxtron wordmark as a mask so it takes the text colour in both themes
+  .bizz-logo-lux {
+    display: block;
+    width: 104px;
+    height: 26px;
+    background: var(--dark);
+    mask: url("/static/luxtron-wordmark.svg") no-repeat left center / contain;
+    -webkit-mask: url("/static/luxtron-wordmark.svg") no-repeat left center / contain;
+  }
+
+  // same mark and pandan palette as resourcefulengineer.com
+  .bizz-logo-re {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+
+    .re-learn {
+      fill: #1f3d33;
+    }
+    .re-system {
+      fill: #2f4a5a;
+    }
+    .re-act {
+      fill: #b4552d;
+    }
+    .re-line {
+      stroke: #5f5c53;
+      stroke-width: 1.6;
+    }
+  }
+
+  .bizz-role-title {
+    color: var(--gray);
+    font-size: 0.85rem;
+  }
+
+  .bizz-role-desc {
+    color: var(--darkgray);
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+
+  .bizz-prev {
+    color: var(--darkgray);
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+
+  .bizz-role-links,
+  .bizz-elsewhere {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+
+    a {
+      color: var(--secondary);
+      text-decoration: underline;
+      text-decoration-style: dotted;
+      text-underline-offset: 3px;
+
+      // quartz gives internal links a highlight, drop it so all links match
+      &.internal {
+        background: none;
+        padding: 0;
+      }
+
+      &::after {
+        content: " ↗";
+        font-size: 0.8em;
+      }
+
+      &:hover {
+        text-decoration-style: solid;
+      }
+    }
+  }
+
+  .bizz-qr {
+    margin-top: 1.5rem;
+    align-self: center;
+    text-align: center;
+    color: var(--gray);
+    font-size: 0.8rem;
+
+    img {
+      width: 140px;
+      height: 140px;
+      margin: 0 auto 0.5rem;
+      border-radius: 6px;
+      // svg has its own white quiet zone, so it scans in dark mode too
+      image-rendering: pixelated;
+    }
+  }
+
+  @media (max-width: 420px) {
+    .bizz-head {
+      gap: 0.75rem;
+    }
+
+    .bizz-avatar {
+      width: 56px;
+      height: 56px;
+    }
+
+    .bizz-head-qr img {
+      width: 92px;
+      height: 92px;
+    }
+
+    .bizz-actions {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .bizz-row {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+:root[saved-theme="dark"] .bizz-logo-re {
+  .re-learn {
+    fill: #7fb59c;
+  }
+  .re-system {
+    fill: #8fb0c4;
+  }
+  .re-line {
+    stroke: #a8a49a;
   }
 }

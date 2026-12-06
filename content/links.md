@@ -12,9 +12,10 @@ comments: false
 <p class="linktree-group">listen</p>
 <a href="https://www.youtube.com/@postgradprocess">post grad process, my podcast</a>
 <p class="linktree-group">work with me</p>
+<a href="/bizz">business card, save my contact</a>
 <a href="https://topmate.io/nkapila6">book a call on topmate</a>
 <a href="https://www.upwork.com/freelancers/nkapila6">hire me on upwork</a>
-<a href="mailto:blog@nkapila.me">email</a>
+<a href="mailto:nkapila6@proton.me">email</a>
 <a href="https://drive.google.com/file/d/1LUzwL5CZsHV87Nc8Le40Nj7SJDdo-x21/view?usp=sharing">resume</a>
 <p class="linktree-group">find me</p>
 <a href="https://nkapila.me">blog</a>
